@@ -1,0 +1,23 @@
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Knitr/R Markdown
+*.utf8.md
+*.knit.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Simulated input data (replace with real GEO data later)
+counts.csv
+metadata.csv
+
+# Temp / cache
+*.tmp
+*.cache
